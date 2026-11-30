@@ -11,7 +11,7 @@ Home Assistant custom integration for **Mitsubishi Connect EU** (GOA platform) â
 
 > **Disclaimer:** This is an unofficial community project. It is not affiliated with, endorsed by, or supported by Mitsubishi Motors or any of its subsidiaries. Use at your own risk.
 
-> **Current version: 1.1.0**
+> **Current version: 1.1.1**
 >
 > Mitsubishi switched off the old login method (OAuth password grant) for Europe on
 > 10 Nov 2026; older versions fail with "Invalid credentials" although your password is

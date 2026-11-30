@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.1
+
+Maintenance release. The integration code is unchanged from 1.1.0.
+
+- Removed two duplicate brand images: `dark_logo.png` and `dark_logo@2x.png` were byte-identical to `dark_icon.png` and `dark_icon@2x.png`. hassfest only reports such duplicates as a warning; the HACS check for new default repositories fails on that warning.
+- README: shows the current version instead of the old update notice (1.0.8 / 1.1.0b6).
+
 ## 1.1.0
 
 First stable release of the 1.1 line (built from 1.1.0b11, which replaces the 1.0.x line).

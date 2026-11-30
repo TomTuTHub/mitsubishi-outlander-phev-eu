@@ -491,7 +491,7 @@ def test_location_still_uses_remembered_hash():
 
 def test_manifest_version_b10():
     m = json.loads((_PKG / "manifest.json").read_text(encoding="utf-8"))
-    assert m["version"].startswith("1.1.0")  # b10-Stand ist in 1.1.0
+    assert m["version"].startswith("1.1.")  # b10-Stand ist seit 1.1.0 enthalten
 
 
 # ---------------------------------------------------------------- Entitaeten
