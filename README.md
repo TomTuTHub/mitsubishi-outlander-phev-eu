@@ -1,7 +1,7 @@
 # TomTuT Mitsubishi Outlander PHEV EU
 
 [![hacs_badge](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://github.com/hacs/integration)
-[![HA Version](https://img.shields.io/badge/Home%20Assistant-2024.1.0%2B-blue)](https://www.home-assistant.io/)
+[![HA Version](https://img.shields.io/badge/Home%20Assistant-2024.11.0%2B-blue)](https://www.home-assistant.io/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 Home Assistant custom integration for **Mitsubishi Connect EU** (GOA platform) — monitor and control your Mitsubishi PHEV or EV directly from Home Assistant.
@@ -11,7 +11,7 @@ Home Assistant custom integration for **Mitsubishi Connect EU** (GOA platform) �
 
 > **Disclaimer:** This is an unofficial community project. It is not affiliated with, endorsed by, or supported by Mitsubishi Motors or any of its subsidiaries. Use at your own risk.
 
-> **Current version: 1.1.1**
+> **Current version: 1.1.2**
 >
 > Mitsubishi switched off the old login method (OAuth password grant) for Europe on
 > 10 Nov 2026; older versions fail with "Invalid credentials" although your password is
@@ -39,7 +39,7 @@ Home Assistant custom integration for **Mitsubishi Connect EU** (GOA platform) �
 
 ## Requirements
 
-- Home Assistant 2024.1.0 or newer
+- Home Assistant 2024.11.0 or newer
 - [HACS](https://hacs.xyz/) installed
 - Mitsubishi Connect EU account (the GOA-based app, used in Europe)
 
@@ -55,12 +55,14 @@ When adding the integration you choose a **region**. **Europe** is the default a
 
 ### Via HACS (recommended)
 
-This integration is available directly in the HACS default store — no custom repository needed.
+This integration is not in the HACS default store yet. Add it to HACS as a custom repository:
 
 1. Open HACS in Home Assistant
-2. Search for **TomTuT Mitsubishi Outlander PHEV EU** and click **Download**
-3. Restart Home Assistant
-4. Go to **Settings → Devices & Services → Add Integration** → search for **Mitsubishi Connect EU**
+2. Open the menu (⋮, top right) → **Custom repositories**
+3. Repository: `https://github.com/TomTuTHub/mitsubishi-outlander-phev-eu`, type: **Integration** → **Add**
+4. Search for **TomTuT Mitsubishi Outlander PHEV EU** and click **Download**
+5. Restart Home Assistant
+6. Go to **Settings → Devices & Services → Add Integration** → search for **Mitsubishi Connect EU**
 
 ### Manual Installation
 

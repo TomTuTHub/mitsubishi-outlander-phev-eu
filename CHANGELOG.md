@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.2
+
+Maintenance release. The integration code is unchanged from 1.1.0. 1.1.1 was not released, its changes are part of this version.
+
+- README: installation via HACS now describes the custom repository way. The integration is not in the HACS default store yet.
+- README: minimum Home Assistant version corrected to 2024.11.0, the same as in `hacs.json`. The integration needs it since 1.0.9.
+- The validation workflow no longer runs on a daily schedule, only on push and pull request.
+
 ## 1.1.1
 
 Maintenance release. The integration code is unchanged from 1.1.0.
